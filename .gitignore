@@ -1,0 +1,10 @@
+# General
+node_modules/
+.DS_Store
+
+# Environment Variables
+**/.env
+
+# Backend
+backend/logs/
+backend/*.log
